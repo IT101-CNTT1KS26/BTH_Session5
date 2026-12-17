@@ -15,7 +15,6 @@
         </ul>
         </nav>
     </header>
-    <>
         <h1>Đặt trước lịch cắt tóc</h1>
         <p>Tạo tài khoản để đặt lịch cắt tóc dễ dàng hơn.</p>
         <section id="gioi-thieu">
@@ -43,19 +42,36 @@
                 <input type="datetime-local" id="ngay" name="ngay" required>
             </p>
             <p>
-            Dịch vụ kèm theo:
-            <input type="checkbox" id="theu-ten" name="dich_vu" value="theu_ten">
-            <label for="theu-ten">Cắt tóc  </label>
-            <input type="checkbox" id="goi-qua" name="dich_vu" value="goi_qua">
-            <label for="goi-qua">Gội đầu</label>
-            <input type="checkbox" id="ao-trum" name="dich_vu" value="ao_trum">
-            <label for="ao-trum">Uốn</label>
-            <lable
+            <label for="nhan-vien">Nhân viên</label>
+            <select id="nhan-vien" name="nhan_vien">
+              <option value="nhan_vien_1">Nhân viên 1</option>
+              <option value="nhan_vien_2">Nhân viên 2</option>
+              <option value="nhan_vien_3">Nhân viên 3</option>
+            </select>
           </p>
-
-
-           
-         </form>
+            <p>
+            Dịch vụ kèm theo:
+            <input type="checkbox" id="cat-toc" name="dich_vu" value="cat_toc">
+            <label for="cat-toc">Cắt tóc  </label>
+            <input type="checkbox" id="goi-dau" name="dich_vu" value="goi_dau">
+            <label for="goi-dau">Gội đầu</label>
+            <input type="checkbox" id="uon-toc" name="dich_vu" value="uon_toc">
+            <label for="uon-toc">Uốn tóc</label>
+            <input type="checkbox" id="nhuom-toc" name="dich_vu" value="nhuom_toc">
+            <label for="nhuom-toc">Nhuộm tóc</label>
+          </p>
+          <p>
+            <label for="dan-do">Dặn dò cho tiệm</label>
+            <textarea id="dan-do" name="dan-do" maxlength="200" placeholder="Ví dụ: Tóc bị gầu."></textarea>
+          </p>
+          <button type="submit">Đặt mua</button>
+          <button type="reset">Nhập lại</button>
+        </form>
+        <footer>
+            <p>Địa chỉ: 123 Đường ABC, Quận XYZ, TP. HCM</p>
+            <p>Số điện thoại: 0123 456 789</p>
+            <p><a href="mailto:info@tiemcat toc.com">Email: info@tiemcat toc.com</a></p>
+        </footer>
 
     </main>
 </body>
